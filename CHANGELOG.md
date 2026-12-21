@@ -1,3 +1,4 @@
+- 2026-12-21: changelog upkeep: reviewed open issues, nothing actionable
 ## v0.3.0 - 2026-12-14
 - Maintenance release: reviewed open issues, nothing actionable.
 - 2026-12-07: routine maintenance: no code changes required
